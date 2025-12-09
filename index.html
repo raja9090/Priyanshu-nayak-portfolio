@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyanshu Nayak - Aerospace AI Engineer</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:Arial,sans-serif;background:linear-gradient(135deg,#0c1445 0%,#1a237e 50%,#00d4ff 100%);color:white;min-height:100vh}
+        .nav{position:fixed;top:0;width:100%;background:rgba(0,0,0,0.9);padding:1rem 0;z-index:100}
+        .nav-links{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;padding:0 2rem}
+        .nav-links a{color:white;text-decoration:none;padding:0.8rem 1.5rem;border-radius:25px;font-weight:bold;transition:all 0.3s}
+        .nav-links a:hover{background:rgba(0,212,255,0.3);transform:scale(1.05)}
+        .hero{padding:160px 2rem 80px;text-align:center}
+        .profile-img{width:280px;height:280px;border-radius:50%;border:8px solid #00d4ff;box-shadow:0 0 50px #00d4ff;margin:0 auto 2rem;display:block;object-fit:cover}
+        h1{font-size:3.5rem;margin-bottom:1rem;text-shadow:0 0 30px #00d4ff}
+        h2{font-size:1.8rem;margin-bottom:1rem}
+        .btn{display:inline-block;background:linear-gradient(45deg,#00d4ff,#0099cc);color:white;padding:1.2rem 2.5rem;text-decoration:none;border-radius:50px;font-weight:bold;margin:1rem;transition:all 0.3s}
+        .btn:hover{transform:translateY(-5px);box-shadow:0 15px 30px rgba(0,212,255,0.4)}
+        .section{padding:80px 2rem;max-width:1200px;margin:0 auto}
+        .section h2{font-size:2.8rem;margin-bottom:3rem;text-align:center;text-shadow:0 0 20px #00d4ff}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.5rem}
+        .card{background:rgba(255,255,255,0.15);backdrop-filter:blur(20px);border-radius:25px;padding:2.5rem;border:1px solid rgba(255,255,255,0.2);transition:all 0.4s}
+        .card:hover{transform:translateY(-12px);box-shadow:0 25px 50px rgba(0,212,255,0.3)}
+        .card h3{color:#00d4ff;font-size:1.6rem;margin-bottom:1.5rem;text-align:center}
+        .card ul{list-style:none;text-align:left}
+        .card li{padding:1rem 0;position:relative;color:#e0e7ff}
+        .card li::before{content:"✦";color:#00d4ff;margin-right:1rem}
+        .timeline{position:relative;max-width:800px;margin:2rem auto}
+        .timeline-item{padding-left:3rem;margin-bottom:3rem;position:relative}
+        .timeline-item::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(#00d4ff,#0099cc)}
+        .timeline-dot{position:absolute;left:-8px;top:5px;width:16px;height:16px;background:#00d4ff;border-radius:50%;box-shadow:0 0 15px #00d4ff}
+        .contact a{color:#00d4ff !important;text-decoration:none;font-weight:bold}
+        @media(max-width:768px){.nav-links{flex-direction:column;gap:1rem}.profile-img{width:220px;height:220px}h1{font-size:2.5rem}}
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="nav-links">
+            <a href="#home">🏠 Home</a>
+            <a href="#skills">⚡ Skills</a>
+            <a href="#education">🎓 Education</a>
+            <a href="#projects">🚁 Projects</a>
+            <a href="#contact">📧 Contact</a>
+        </div>
+    </div>
+
+    <section id="home" class="hero">
+        <img src="WhatsApp-Image-2025-12-09-at-57.00.jpg" alt="Priyanshu Nayak" class="profile-img">
+        <h1>Priyanshu Nayak</h1>
+        <h2>Aerospace, AI & ML Engineer</h2>
+        <p>Specializing in Computer Vision & Autonomous Aerial Systems</p>
+        <a href="#projects" class="btn">🚀 View Projects</a>
+        <a href="#contact" class="btn">📞 Contact Me</a>
+    </section>
+
+    <section id="skills" class="section">
+        <h2>Technical Expertise</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🎯 Core AI/ML Skills</h3>
+                <ul>
+                    <li>3D Experience</li>
+                    <li>Data Analysis</li>
+                    <li>Machine Learning</li>
+                    <li>Artificial Intelligence</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🔬 Advanced Technologies</h3>
+                <ul>
+                    <li>Generative AI</li>
+                    <li>Deep Learning</li>
+                    <li>Computer Vision</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <h2>Education Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <h3>🏆 B.Tech Aerospace Engineering</h3>
+                <p><strong>Centurion University of Technology and Management</strong><br>Currently Pursuing</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <h3>📚 Higher Secondary Certificate</h3>
+                <p><strong>Jatiya Kabi Bira Kishore Higher Secondary School</strong><br>Passed out: 2021</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Current Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🚁 Human Autonomous Detection</h3>
+                <p>Tactical Aerial Reconnaissance System</p>
+                <ul>
+                    <li>Computer Vision</li>
+                    <li>Edge AI Processing</li>
+                    <li>Real-time Detection</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🧠 Human Behaviour Understanding</h3>
+                <p>Edge-Based Emotion, Pose & Gesture Recognition with XAI</p>
+                <ul>
+                    <li>Multi-Modal AI</li>
+                    <li>Explainable AI (XAI)</li>
+                    <li>Edge Deployment</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Get In Touch</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>📧 Contact Information</h3>
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:priyanshunayak904@gmail.com" class="contact">priyanshunayak904@gmail.com</a></li>
+                    <li><strong>WhatsApp:</strong> <a href="https://wa.me/918249830805" class="contact">+91 8249830805</a></li>
+                    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/priyanshu-nayak-000107231" target="_blank" class="contact">Priyanshu Nayak</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
